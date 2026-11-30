@@ -1,9 +1,11 @@
 
 <div align="center">
     <p style="font-family:verdana">I'm Listening Now...</p>
-    <a href="https://music-profile.rayriffy.com">
-      <img src="https://music-profile.rayriffy.com/theme/light.svg?uid=001927.3d2f071b35904ee1be994a9d32f26b03.1653" alt="Apple Music GitHub profile" />
-    </a>
+    <img
+    src="https://music-profile.rayriffy.com/theme/light.svg?uid=001927.3d2f071b35904ee1be994a9d32f26b03.1653"
+    alt="Apple Music GitHub profile"
+    style="max-width: 100%; height: auto;"
+    />
 </div></br>
 <p align="center">
 </p>
